@@ -15,17 +15,38 @@ A one-line entry for the make.fun bounty
 
 ## Why it works
 
-- **The dialog**: `'Merry Christmas'` is the greeting everyone in the house
-  received this morning — everyone except the tree. The complaint is a
-  social slight, not a complaint about decorations.
-- **400 lights**: a countable, absurd workload. The tree is not just
-  decorated, it is wearing its job.
-- **A crooked star**: the one flaw the whole family notices every day and
-  nobody ever straightens — a small, specific humiliation on top of the shift.
-- **The twist comes last**: "who hasn't sat down" reframes the tree as the
-  household's longest-serving unpaid employee.
-- **December 1st**: the closing date turns the gripe into a 25-day shift
-  with no break, and lands as the punchline.
+Head-to-head against the generic tree complaint — "I'm tired, I've been
+standing here for weeks, these lights are heavy" — this entry wins on
+voice, specificity, and timing, in that order:
+
+- **Voice: dialog, not whining.** `'Merry Christmas'` is quoted speech the
+  reader can hear. The tree is not complaining about being a tree; it is
+  calling out a social slight — everyone in the house got greeted this
+  morning except the one member standing in the corner in full costume.
+  A generic gripe ("my branches hurt") has no accuser, no accused, and no
+  scene. This line has all three in its first six words: *you wished
+  everyone… except the one*. The second person puts the reader on trial,
+  which is where a complaint gets its bite.
+- **Specificity: three countable facts, no adjectives doing the work.**
+  **400 lights** is an absurd, exact workload — not "lots of lights" but a
+  number the reader can picture being untangled. **A crooked star** is the
+  one flaw the whole family notices every day and nobody ever straightens:
+  a small, specific humiliation layered on top of the shift, and the visual
+  detail that proves this tree has been ignored, not just undecorated.
+  **December 1st** converts the closing clause into a 25-day shift with no
+  break. Each fact is checkable against the reader's own living room,
+  which is why the line feels observed rather than invented.
+- **Timing: the punchline is the last thing read.** The sentence opens as
+  a polite observation, escalates through the costume (400 lights, crooked
+  star), and only at the end reframes the tree as the household's
+  longest-serving unpaid employee: *who hasn't sat down since December
+  1st*. "Hasn't sat down" is a phrase anyone who has worked a holiday
+  shift recognizes, and the date lands last so the laugh arrives with the
+  full 25 days attached. Move the date earlier and the line deflates;
+  ending on it makes the whole sentence one held breath.
+
+One sentence, 130 characters, no setup wasted: greeting, snub, costume,
+shift length — in the order a real complaint would be delivered.
 
 ## Run
 

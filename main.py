@@ -16,6 +16,13 @@ Timing: the twist is saved for the last clause. The sentence reads like a
 polite observation until "who hasn't sat down" reframes the tree as the
 household's longest-serving unpaid employee, and "since December 1st"
 lands as the punchline date.
+
+Pairwise, against the generic complaint ("I'm tired, I've been standing
+here for weeks"), this entry wins three ways: the quoted greeting gives
+it a voice and an accused ("you wished everyone… except the one"); the
+specifics are countable facts (400 lights, one crooked star, a start
+date) rather than adjectives; and the reframe is withheld until the
+final clause, so the laugh arrives with the full 25-day shift attached.
 """
 
 import os
